@@ -54,6 +54,7 @@ StringPractice/
 | 7 | `replace(old, new)` | Replaces a character or word with another |
 | 8 | `charAt(index)` | Returns the character at the specified index |
 
+
 ---
 
 ## 💻 Expected Output
